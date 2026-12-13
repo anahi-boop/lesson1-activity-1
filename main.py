@@ -17,7 +17,7 @@ print("zara's birthday:", zara)
 print("arav's birthday:", arav)
 print("mia's birthday" , mia)
 print("leo's birthday", leo)
-print("nina's birythday", nina)
+print("nina's birthday", nina)
 
 
 #part 3: add a new friend
